@@ -1,0 +1,49 @@
+/* Blue-Purple theme overrides */
+body {
+    background: #f0f4f8;
+}
+
+header {
+    background: linear-gradient(90deg, #6a11cb, #2575fc);
+}
+
+.hero {
+    background: linear-gradient(135deg, #6a11cb, #2575fc);
+    color: #fff;
+}
+
+.hero .btn {
+    background: #8e44ad;
+}
+
+.features {
+    gap: 40px;
+}
+
+.card {
+    background: linear-gradient(145deg, #8e44ad, #3498db);
+    color: #fff;
+    border: none;
+}
+
+.card h5 {
+    color: #fff;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 8px 30px rgba(0,0,0,0.3);
+}
+
+/* Add page specific styles */
+.about-cards, .contact-cards, .faq-cards, .history-cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.card p {
+    color: #ecf0f1;
+}

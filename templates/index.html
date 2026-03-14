@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Brain Tumor Detection</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="{{ url_for('static', filename='style.css') }}" rel="stylesheet">
+</head>
+<body>
+
+<!-- Navbar -->
+<header class="d-flex justify-content-between align-items-center px-5 py-3" style="background: linear-gradient(90deg, #6a11cb, #2575fc);">
+    <div class="logo text-white fw-bold fs-4">BrainScan AI</div>
+    <nav>
+        <a href="/" class="text-white me-4">Home</a>
+        <a href="/about" class="text-white me-4">About</a>
+        <a href="/contact" class="text-white me-4">Contact</a>
+        <a href="/faq" class="text-white me-4">FAQ</a>
+        <a href="/history" class="text-white me-4">History</a>
+        <a href="/upload" class="btn btn-light btn-sm">Upload MRI</a>
+    </nav>
+</header>
+
+<!-- Hero Section -->
+<section class="text-center py-5" style="background: #3498db; color: #fff;">
+    <div class="container">
+        <h1 class="display-5 fw-bold mb-3">AI-Powered Brain Tumor Detection</h1>
+        <p class="lead mb-4">Upload your MRI scan and get fast, reliable predictions in seconds.</p>
+        <a href="/upload" class="btn btn-purple btn-lg me-3">Upload MRI</a>
+        <a href="/about" class="btn btn-outline-light btn-lg">Learn More</a>
+    </div>
+</section>
+
+<!-- Features Section -->
+<section class="py-5">
+    <div class="container">
+        <div class="row g-4 text-center">
+            <div class="col-md-4">
+                <div class="card p-4 shadow-sm border-0 rounded-4">
+                    <h5 class="fw-bold mb-2">Fast & Efficient</h5>
+                    <p class="mb-0">Real-time predictions with an optimized CNN model.</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card p-4 shadow-sm border-0 rounded-4">
+                    <h5 class="fw-bold mb-2">High Accuracy</h5>
+                    <p class="mb-0">Trained on thousands of MRI scans for precise detection.</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card p-4 shadow-sm border-0 rounded-4">
+                    <h5 class="fw-bold mb-2">Safe & Private</h5>
+                    <p class="mb-0">All images are processed securely without storing personal data.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer class="text-center py-3 mt-5" style="background: #6a11cb; color: #fff;">
+    &copy; 2026 BrainScan AI. All rights reserved.
+</footer>
+
+</body>
+</html>

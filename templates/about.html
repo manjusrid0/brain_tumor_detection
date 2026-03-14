@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>About Brain Tumor Detection</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="{{ url_for('static', filename='style.css') }}" rel="stylesheet">
+</head>
+<body>
+
+<!-- Navbar -->
+<header class="d-flex justify-content-between align-items-center px-5 py-3" style="background: linear-gradient(90deg, #6a11cb, #2575fc);">
+    <div class="logo text-white fw-bold fs-4">BrainScan AI</div>
+    <nav>
+        <a href="/" class="text-white me-4">Home</a>
+        <a href="/about" class="text-white me-4">About</a>
+        <a href="/contact" class="text-white me-4">Contact</a>
+        <a href="/faq" class="text-white me-4">FAQ</a>
+        <a href="/history" class="text-white me-4">History</a>
+        <a href="/upload" class="btn btn-light btn-sm">Upload MRI</a>
+    </nav>
+</header>
+
+<!-- Hero -->
+<section class="text-center py-5" style="background: #3498db; color: #fff;">
+    <div class="container">
+        <h1 class="display-5 fw-bold mb-3">About Brain Tumor Detection</h1>
+        <p class="lead mb-4">Learn how our AI system detects brain tumors using advanced neural networks.</p>
+    </div>
+</section>
+
+<!-- Cards Section -->
+<section class="py-5">
+    <div class="container">
+        <div class="row g-4 text-center">
+            <div class="col-md-4">
+                <div class="card p-4 shadow-sm border-0 rounded-4">
+                    <h5 class="fw-bold mb-2">Dataset</h5>
+                    <p>High-quality MRI scans of healthy and tumor-affected brains.</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card p-4 shadow-sm border-0 rounded-4">
+                    <h5 class="fw-bold mb-2">Model</h5>
+                    <p>Deep CNN trained to detect tumors accurately and efficiently.</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card p-4 shadow-sm border-0 rounded-4">
+                    <h5 class="fw-bold mb-2">Performance</h5>
+                    <p>Reliable results with high accuracy on unseen MRI scans.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer class="text-center py-3 mt-5" style="background: #6a11cb; color: #fff;">
+    &copy; 2026 BrainScan AI. All rights reserved.
+</footer>
+
+</body>
+</html>
